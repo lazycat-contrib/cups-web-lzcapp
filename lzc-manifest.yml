@@ -30,8 +30,8 @@ application:
             observerTimeoutMs: 10000
 services:
   cups:
-    # upstream: docker.io/hanxi/cups-web:v0.3.0
-    image: registry.lazycat.cloud/czyt/hanxi/cups-web:fb38ac798164c246
+    # upstream: docker.io/hanxi/cups-web:v0.3.1
+    image: registry.lazycat.cloud/czyt/hanxi/cups-web:af9e31332cadd1dc
     # CUPS usb backend must run as root (see upstream docker-compose notes)
     user: "0"
     environment:
